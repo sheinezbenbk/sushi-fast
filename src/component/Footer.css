@@ -1,0 +1,28 @@
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+.site-footer {
+	background: #BCD9AE;
+	color: #d1d5db;
+	padding: 28px 16px 12px;
+	font-size: 0.95rem;
+}
+
+
+.footer-nav a:hover { text-decoration: underline; }
+
+.footer-bottom {
+	max-width: 1100px;
+	margin: 0 auto;
+	border-top: 1px solid #a9c29d;
+	padding: 12px 8px 0;
+	text-align: center;
+	color: #6d8877;
+}
+
+@media (max-width: 760px) {
+	.footer-inner { flex-direction: column; gap: 16px; }
+	.footer-col { width: 100%; }
+}
+
